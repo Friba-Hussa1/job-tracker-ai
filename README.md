@@ -2,7 +2,7 @@
 
 Track your job applications and get an AI-based resume ↔︎ job description match score — **free**, no API keys required.
 
-https://github.com/YOUR_USERNAME/job-tracker-ai
+https://github.com/Friba-Hussa1/job-tracker-ai
 
 ## ✨ Features
 
